@@ -1,0 +1,4 @@
+interface:
+  display_name: "FictionLab Tester"
+  short_description: "Playtest and grade FictionLab scenarios"
+  default_prompt: "Use $fictionlab-test to playtest my current FictionLab scenario and produce a scored report."

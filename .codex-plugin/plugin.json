@@ -1,0 +1,24 @@
+{
+  "name": "fictionlab-tester",
+  "version": "2.8.1",
+  "description": "Playtest and evaluate FictionLab scenarios in Codex without an API key.",
+  "author": {
+    "name": "FictionLab Tester"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FictionLab Tester",
+    "shortDescription": "API-key-free scenario playtesting in Codex.",
+    "longDescription": "Runs FictionLab scenario playtests through Codex browser control, grades each turn against the v2.8.1 rubric, reviews scenario architecture, and creates a standalone HTML report without storing an OpenAI API key.",
+    "developerName": "FictionLab Tester",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Browser", "Write"],
+    "composerIcon": "./assets/icon128.png",
+    "logo": "./assets/icon128.png",
+    "defaultPrompt": [
+      "Playtest my current FictionLab scenario for six turns.",
+      "Stress-test this FictionLab scenario and create a report.",
+      "Review my FictionLab scenario architecture."
+    ]
+  }
+}
